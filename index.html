@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Personal Blog</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+    }
+    header {
+      text-align: center;
+      padding: 30px 15px;
+      background: #ffffff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    button {
+      padding: 8px 16px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    main {
+      max-width: 700px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+    .post {
+      background: #ffffff;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .date {
+      font-size: 12px;
+      color: gray;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: gray;
+    }
+    .dark {
+      background: #121212;
+      color: #ffffff;
+    }
+    .dark header,
+    .dark .post {
+      background: #1e1e1e;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>My Personal Blog</h1>
+    <p>Built using my phone</p>
+    <button onclick="toggleMode()">Dark Mode</button>
+  </header>
+
+  <main>
+    <article class="post">
+      <h2>My First Blog Post</h2>
+      <p class="date">18 Jan 2026</p>
+      <p>
+        This is my first blog. I built it using my mobile phone and ChatGPT.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 My Blog</p>
+  </footer>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark");
+    }
+  </script>
+</body>
+</html>
